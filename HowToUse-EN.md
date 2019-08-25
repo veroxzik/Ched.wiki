@@ -1,6 +1,6 @@
 # Screen Overview
 
-![image](https://user-images.githubusercontent.com/7324519/37137936-5d4e9184-22eb-11e8-964c-8e8107cca1a3.png)
+![image](/images/main-display.png)
 
 # Editing Tools
 There are three editijng tools: a pen tool, a selection tool, and an eraser tool.
@@ -12,28 +12,28 @@ The active tool can be switched from the main toolbar.
 # About Divisions
 In this editor, all notes are placed on divisions (quantizations in musical terms). You can change the division from the dropdown box shown below.
 
-![image](https://user-images.githubusercontent.com/7324519/37137885-2aabe45c-22eb-11e8-9d0b-d27d840c6476.png)
+![image](/images/note-division.png)
 
 You can also select "Custom" which will allow you to use divisions not specified in the dropdown.
 
-![image](https://user-images.githubusercontent.com/7324519/37137895-34373ee0-22eb-11e8-9b8f-724f1c1ef085.png)
+![image](/images/custom-quantization.png)
 
 ## Short Notes (TAP, ExTAP, Flick, Damage)
 Click in the NotePane with the pen tool to place a note at the position (specified by the division).
 
-![image](https://user-images.githubusercontent.com/7324519/37137950-71acca88-22eb-11e8-8d2f-9de812650b1f.png)
+![image](/images/short-note-start.png)
 
 You can move the note by dragging in the middle and adjust the width by dragging either edge of the note.
 
-![image](https://user-images.githubusercontent.com/7324519/37138011-b7c70010-22eb-11e8-88f0-b651cc609b27.png)
-![image](https://user-images.githubusercontent.com/7324519/37138021-c2f31546-22eb-11e8-9b69-dd8fc6ab86a6.png)
+![image](/images/short-note-width.png)
+![image](/images/short-note-move.png)
 
 Erase the note by clicking on it with the eraser tool.
 
 ## Long Notes (Hold, Slide)
 Clicking on the NotePane will place the start of the long note. Drag the end point (while the mouse button is still held) to set its length.
 
-![image](https://user-images.githubusercontent.com/7324519/37264078-d4888e66-25ee-11e8-91ac-fdac15089bd9.png)
+![image](/images/hold-note.png)
 
 After placing the note, you can adjust its length by dragging the end point. As with short notes, you can move and change the width by dragging the start note.
 Erase the note by clicking on **the start note** with the eraser tool. You cannot delete the note by clicking on its background or the end note.
@@ -42,8 +42,8 @@ Place and edit Slide notes using the same method.
 Clicking on the background of a Slide note with the SLIDE button enabled will add an invisible step point.
 Clicking on the background of a Slide note with the SLIDE (STEP) button enabled will add a visible step point.
 
-![image](https://user-images.githubusercontent.com/7324519/37264121-162981f4-25ef-11e8-8a74-91bad69d40d8.png)
-![image](https://user-images.githubusercontent.com/7324519/37264134-23069df8-25ef-11e8-9381-3cdc1f9661ca.png)
+![image](/images/slide-invisible.png)
+![image](/images/slide-visible.png)
 
 All step points can be moved and resized like short notes.
 
@@ -76,7 +76,7 @@ This will delete events (BPM change, High Speed, Time Signature change) at the s
 
 ## View
 ### Score Preview
-Switch to [Preview Mode(http://sdvx.in/chunithm.html).
+Switch to [Preview Mode](http://sdvx.in/chunithm.html).
 Notes cannot be added while in Preview Mode.
 
 ![image](https://user-images.githubusercontent.com/7324519/36303391-5f361d1a-134f-11e8-93f4-3e68f7a371d9.png)
