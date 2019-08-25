@@ -1,6 +1,6 @@
 # Screen Overview
 
-![image](/images/main-display.png)
+[[images/main-display.png]]
 
 # Editing Tools
 There are three editijng tools: a pen tool, a selection tool, and an eraser tool.
@@ -12,28 +12,28 @@ The active tool can be switched from the main toolbar.
 # About Divisions
 In this editor, all notes are placed on divisions (quantizations in musical terms). You can change the division from the dropdown box shown below.
 
-![image](/images/note-division.png)
+[[images/note-division.png]]
 
 You can also select "Custom" which will allow you to use divisions not specified in the dropdown.
 
-![image](/images/custom-quantization.png)
+[[images/custom-quantization.png]]
 
 ## Short Notes (TAP, ExTAP, Flick, Damage)
 Click in the NotePane with the pen tool to place a note at the position (specified by the division).
 
-![image](/images/short-note-start.png)
+[[images/short-note-start.png]]
 
 You can move the note by dragging in the middle and adjust the width by dragging either edge of the note.
 
-![image](/images/short-note-width.png)
-![image](/images/short-note-move.png)
+[[images/short-note-width.png]]
+[[images/short-note-move.png]]
 
 Erase the note by clicking on it with the eraser tool.
 
 ## Long Notes (Hold, Slide)
 Clicking on the NotePane will place the start of the long note. Drag the end point (while the mouse button is still held) to set its length.
 
-![image](/images/hold-note.png)
+[[images/hold-note.png]]
 
 After placing the note, you can adjust its length by dragging the end point. As with short notes, you can move and change the width by dragging the start note.
 Erase the note by clicking on **the start note** with the eraser tool. You cannot delete the note by clicking on its background or the end note.
@@ -42,8 +42,8 @@ Place and edit Slide notes using the same method.
 Clicking on the background of a Slide note with the SLIDE button enabled will add an invisible step point.
 Clicking on the background of a Slide note with the SLIDE (STEP) button enabled will add a visible step point.
 
-![image](/images/slide-invisible.png)
-![image](/images/slide-visible.png)
+[[images/slide-invisible.png]]
+[[images/slide-visible.png]]
 
 All step points can be moved and resized like short notes.
 
