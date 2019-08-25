@@ -15,10 +15,12 @@ Runs on: **Slides that include start or end points within the selection**
 
 Combines the start and end points of slides that are placed on top of each other. If an end point has an AIR or AIR-ACTION, then it is not combined.
 
-### Slide Ripple Generator (Technical name)
+### Slide Wiggle Plugin (Technical name)
 Runs on: Slides with **only two** step points (either visible or invisible). The two step points must be evenly spaced.
 
-This will repeat the two step points for the duration of the slide, creating a ripple / wiggle motion.
+This will repeat the two step points for the duration of the slide, creating a wiggle / ripple motion.
+
+[[images/wiggle-before.png]] [[images/wiggle-after.png]]
 
 ### Slide Flip (Time-axis)
 Flips the selected slide in the time axis (vertically).
